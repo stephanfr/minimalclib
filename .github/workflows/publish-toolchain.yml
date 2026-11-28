@@ -9,7 +9,7 @@ on:
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: stephanfr/aarch64-bare-metal-toolchain
-  IMAGE_TAG: 13.3.rel1
+  IMAGE_TAG: 15.2.rel1
 
 jobs:
   publish:
