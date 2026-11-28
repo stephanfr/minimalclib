@@ -1,12 +1,12 @@
 # Base image for building and testing minimalclib (and sibling libraries).
 # Provides:
-#   - aarch64-none-elf bare-metal cross-compiler (ARM GNU Toolchain 13.3.rel1)
+#   - aarch64-none-elf bare-metal cross-compiler (ARM GNU Toolchain 15.2.rel1)
 #   - Native gcc/g++ for host tests
 #   - CppUTest 4.0 from source
 #   - Coverage tooling (gcovr, lcov)
 #   - make, git, curl
 #
-# Published to: ghcr.io/stephanfr/aarch64-bare-metal-toolchain:13.3.rel1
+# Published to: ghcr.io/stephanfr/aarch64-bare-metal-toolchain:15.2.rel1
 #
 # Toolchain is installed under /opt/arm-gnu-toolchain so that
 # TOOLS=/opt satisfies the makefiles.
@@ -14,7 +14,7 @@
 FROM ubuntu:24.04
 
 ARG DEBIAN_FRONTEND=noninteractive
-ARG TOOLCHAIN_VERSION=13.3.rel1
+ARG TOOLCHAIN_VERSION=15.2.rel1
 ARG TOOLCHAIN_ARCH=x86_64
 ARG TOOLCHAIN_TARGET=aarch64-none-elf
 ARG TOOLCHAIN_TARBALL=arm-gnu-toolchain-${TOOLCHAIN_VERSION}-${TOOLCHAIN_ARCH}-${TOOLCHAIN_TARGET}.tar.xz
